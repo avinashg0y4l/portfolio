@@ -27,12 +27,12 @@ export const certificates = [
   {
     id: 1,
     src: certSAP,
-    title: "SAP Certificate",
+    title: "SAP Certified Associate – Back-End Developer, ABAP Cloud",
     issuer: "SAP Global Certification",
     date: "March 2024",
     validation: "Valid Forever",
     description:
-      "Earned SAP Global Certification demonstrating expertise in SAP ERP modules and enterprise solutions."
+      "Earned SAP Associate certification in ABAP Cloud back-end development."
   },
   {
     id: 2,
@@ -47,12 +47,12 @@ export const certificates = [
   {
     id: 3,
     src: certGithub,
-    title: "GitHub",
-    issuer: "GitHub Education",
+    title: "Career Essentials in GitHub",
+    issuer: "LinkedIn Learning and GitHub",
     date: "January 2024",
     validation: "Valid Forever",
     description:
-      "Recognized for contributions and completion of GitHub Student Developer Pack training, demonstrating version control and collaborative software development."
+      "Completed the Career Essentials in GitHub learning program."
   },
   {
     id: 4,

@@ -31,7 +31,7 @@ const Header = () => {
         className="text-3xl sm:text-6xl lg:text-[66px] font-Ovo"
       >
         <TypeAnimation
-          sequence={['Software Developer', 1500, 'Automation Enthusiast', 1500]}
+          sequence={['Technical Assistant', 1800, 'Electronics & Robotics', 1800]}
           speed={50}
           deletionSpeed={40}
           wrapper="span"
@@ -46,10 +46,9 @@ const Header = () => {
         transition={{ duration: 0.6, delay: 0.7 }}
         className="max-w-2xl mx-auto font-Ovo"
       >
-        I’m an <span className="font-semibold">Electronics & Communication Engineering graduate</span> 
-        passionate about building <span>intelligent systems</span> at the intersection of 
-        <span className="font-semibold"> software</span> and <span className="font-semibold">hardware</span>. 
-        My journey spans <span>robotics, embedded systems, and AI-driven automation</span>, where I love turning innovative ideas into real-world solutions.
+        I’m a <span className="font-semibold">Technical Assistant in the ECE Laboratory at IIIT Hyderabad</span> and an
+        Electronics & Communication Engineering graduate. My work spans embedded hardware, robotics,
+        drone navigation, and AI-based computer vision.
       </motion.p>
 
       <div className="flex flex-col sm:flex-row items-center gap-4 mt-4">

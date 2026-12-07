@@ -68,11 +68,10 @@ const About = () => {
             className="flex-1 w-full"
           >
             <p className="mb-8 max-w-2xl font-Ovo text-gray-600 dark:text-white/80 leading-6">
-              Aspiring Software Developer and ATL Instructor with hands-on
-              experience in robotics, embedded systems, and automation. Worked on
-              real-time projects in drone mission planning, computer vision, and
-              intelligent transportation systems, including research experience at
-              IIT Jodhpur.
+              I support hands-on engineering work at IIIT Hyderabad’s ECE Laboratory.
+              Previously, I taught electronics and robotics in Atal Tinkering Labs at Jawahar
+              Navodaya Vidyalayas. My projects include drone-based fire and smoke detection,
+              autonomous minidrone navigation, and intersection safety analysis at IIT Jodhpur.
             </p>
 
             <motion.ul
@@ -117,17 +116,13 @@ const About = () => {
               transition={{ delay: 1.5, duration: 0.6 }}
               className="flex flex-wrap items-center gap-3 sm:gap-4"
             >
-              {toolsData.map((tool, index) => (
+              {toolsData.map((tool) => (
                 <motion.li
                   whileHover={{ scale: 1.08 }}
-                  key={index}
-                  className="flex items-center justify-center w-12 sm:w-13 aspect-square border border-gray-400 dark:border-white/30 rounded-lg cursor-pointer hover:bg-lightHover hover:-translate-y-1 duration-500 hover:shadow-black dark:hover:bg-darkHover dark:hover:shadow-white"
+                  key={tool}
+                  className="flex items-center justify-center px-3 py-2 text-sm text-gray-700 dark:text-white border border-gray-400 dark:border-white/30 rounded-lg cursor-pointer hover:bg-lightHover hover:-translate-y-1 duration-500 hover:shadow-black dark:hover:bg-darkHover dark:hover:shadow-white"
                 >
-                  <img
-                    src={tool}
-                    alt="Tool"
-                    className="w-5 sm:w-6 object-contain"
-                  />
+                  {tool}
                 </motion.li>
               ))}
             </motion.ul>

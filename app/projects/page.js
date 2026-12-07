@@ -49,12 +49,20 @@ export default function ProjectsPage() {
             >
               {/* Thumbnail */}
               <div className="relative w-full h-56">
-                <Image
-                  src={project.bgImage.replace("./", "/assets/")}
-                  alt={project.title}
-                  fill
-                  className="object-cover"
-                />
+                {project.bgImage ? (
+                  <Image
+                    src={project.bgImage.replace("./", "/assets/")}
+                    alt={project.imageAlt || project.title}
+                    fill
+                    className={project.imageSource ? "object-contain bg-lightHover dark:bg-darkHover" : "object-cover"}
+                  />
+                ) : (
+                  <div className="grid h-full place-items-center bg-lightHover px-6 text-center dark:bg-darkHover">
+                    <p className="max-w-xs font-Ovo text-2xl text-gray-800 dark:text-white">
+                      {project.description}
+                    </p>
+                  </div>
+                )}
 
                 {/* Overlay Buttons */}
                 <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 
@@ -124,7 +132,7 @@ export default function ProjectsPage() {
             >
               <motion.div
                 className="bg-white dark:bg-gray-900 border border-gray-300 dark:border-gray-700 
-                            rounded-2xl shadow-xl w-full max-w-3xl p-6 relative my-12"
+                            max-h-[90dvh] overflow-y-auto rounded-2xl shadow-xl w-full max-w-3xl p-6 relative my-12"
                 initial={{ scale: 0.9 }}
                 animate={{ scale: 1 }}
                 exit={{ scale: 0.9 }}
@@ -145,13 +153,22 @@ export default function ProjectsPage() {
 
                 {/* Image */}
                 {selectedProject.preview && (
-                  <Image
-                    src={selectedProject.preview.replace("./", "/assets/")}
-                    alt={selectedProject.title}
-                    width={800}
-                    height={450}
-                    className="rounded-xl mb-4 object-cover shadow"
-                  />
+                  <figure className="mb-4">
+                    <Image
+                      src={selectedProject.preview.replace("./", "/assets/")}
+                      alt={selectedProject.imageAlt || selectedProject.title}
+                      width={800}
+                      height={450}
+                      className={`rounded-xl shadow ${selectedProject.imageSource ? "max-h-[48dvh] w-full object-contain" : "object-cover"}`}
+                    />
+                    {selectedProject.imageSource && (
+                      <figcaption className="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                        <a href={selectedProject.imageSource.href} target="_blank" rel="noreferrer" className="underline">
+                          Image source · {selectedProject.imageSource.label}
+                        </a>
+                      </figcaption>
+                    )}
+                  </figure>
                 )}
 
                 {/* Description */}

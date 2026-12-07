@@ -2,10 +2,10 @@ import "./globals.css";
 import { Providers } from "@/components/Providers";
 
 export const metadata = {
-  title: "Avinash Goyal | AI, Robotics & STEM Educator",
+  title: "Avinash Goyal | ECE Lab, Embedded Systems & Robotics",
 
   description:
-    "Avinash Goyal is an AI, Robotics, Embedded Systems and STEM educator working with students through hands-on technology workshops at Jawahar Navodaya Vidyalayas including JNV Sirpur Kagaznagar, JNV Daman, JNV Karimnagar, JNV Pauri Garhwal and JNV Pithoragarh.",
+    "Avinash Goyal is a Technical Assistant in the ECE Laboratory at IIIT Hyderabad with experience in embedded systems, robotics, drone navigation, computer vision, and hands-on STEM instruction.",
 
   keywords: [
     "Avinash Goyal",
@@ -83,9 +83,9 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Avinash Goyal | AI, Robotics & STEM Educator",
+    title: "Avinash Goyal | ECE Lab, Embedded Systems & Robotics",
     description:
-      "Portfolio of Avinash Goyal — AI, Robotics, Embedded Systems, IoT and STEM educator working with students through hands-on technology workshops.",
+      "Portfolio of Avinash Goyal, Technical Assistant in the ECE Laboratory at IIIT Hyderabad. Explore projects in embedded systems, robotics, and computer vision.",
     url: "https://avinashg0y4l.github.io/portfolio/",
     siteName: "Avinash Goyal Portfolio",
     images: [
@@ -93,7 +93,7 @@ export const metadata = {
         url: "/portfolio/assets/work-1.png",
         width: 800,
         height: 600,
-        alt: "Avinash Goyal - AI, Robotics and STEM Educator",
+        alt: "Traffic safety analysis project from Avinash Goyal’s portfolio",
       },
     ],
     locale: "en_IN",
@@ -102,9 +102,9 @@ export const metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Avinash Goyal | AI, Robotics & STEM Educator",
+    title: "Avinash Goyal | ECE Lab, Embedded Systems & Robotics",
     description:
-      "AI, Robotics, Embedded Systems, IoT and STEM educator working with students across Jawahar Navodaya Vidyalayas.",
+      "Avinash Goyal supports the ECE Laboratory at IIIT Hyderabad and works with embedded hardware, robotics, and computer vision.",
     images: ["/portfolio/assets/work-1.png"],
   },
 
